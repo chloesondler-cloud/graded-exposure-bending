@@ -1,0 +1,150 @@
+{
+  "screens": {
+    "intake": {
+      "screen_id": "intake",
+      "type": "multi_step_form",
+      "progress_indicator": true,
+      "total_steps": 5,
+      "back_navigation": true,
+      "header": "Before We Get Moving",
+      "subheader": "Help us understand your experience so we can personalize your program."
+    },
+    "program_intro": {
+      "screen_id": "program_intro",
+      "type": "intro",
+      "header": "Bending with Confidence",
+      "subheader": "A program designed to help your brain learn that bending is safe.",
+      "body": "We'll move through a series of exercises, starting easy and building gradually. Some days you might get through all five steps. Other days, fewer — and that's exactly right. There's no rush here.",
+      "progress_visual": {
+        "type": "phase_tracker",
+        "total_phases": 5,
+        "state": "all_upcoming"
+      },
+      "education_callout": {
+        "headline": "This isn't just about stretching.",
+        "body": "Pain can make the brain treat safe movements as threats. These exercises gently teach your nervous system that bending is okay — one step at a time."
+      },
+      "cta": "Let's Begin"
+    },
+    "exercise_phase": {
+      "screen_id": "exercise_phase",
+      "type": "template",
+      "note": "Repeated for each of the 5 phases. Content populated from exercises.json.",
+      "components": [
+        {
+          "component": "phase_indicator",
+          "content": "Phase [X] of 5",
+          "subtext": "[Phase Label]"
+        },
+        {
+          "component": "progress_tracker",
+          "type": "step_dots",
+          "active_step": "[X]"
+        },
+        {
+          "component": "exercise_title",
+          "content": "[Exercise Name]"
+        },
+        {
+          "component": "movement_visual",
+          "type": "illustration_placeholder",
+          "note": "Placeholder for exercise illustration or animation"
+        },
+        {
+          "component": "movement_cue",
+          "label": "How to move",
+          "content": "[Cue from exercises.json]"
+        },
+        {
+          "component": "education_card",
+          "headline": "[Education headline from exercises.json]",
+          "body": "[Education body from exercises.json]",
+          "style": "soft_background_callout"
+        },
+        {
+          "component": "cta_primary",
+          "content": "I did it"
+        }
+      ]
+    },
+    "confidence_check": {
+      "screen_id": "confidence_check",
+      "type": "rating_prompt",
+      "note": "Shown after each completed phase.",
+      "header": "How did that feel?",
+      "scale": {
+        "type": "5_point",
+        "display": "icon_and_label",
+        "options": [
+          { "value": 1, "label": "Very threatening", "icon": "tense_face" },
+          { "value": 2, "label": "A bit tense", "icon": "slightly_tense" },
+          { "value": 3, "label": "Neutral", "icon": "neutral_face" },
+          { "value": 4, "label": "Mostly okay", "icon": "relaxed" },
+          { "value": 5, "label": "Completely safe", "icon": "calm_face" }
+        ]
+      },
+      "continue_options": [
+        {
+          "option": "continue",
+          "label": "Continue to Phase [X+1]",
+          "condition": "next_phase_exists"
+        },
+        {
+          "option": "end_session",
+          "label": "That's enough for today",
+          "condition": "always_shown"
+        }
+      ]
+    },
+    "repetition_reinforcement": {
+      "screen_id": "repetition_reinforcement",
+      "type": "exercise_repeat",
+      "header": "Let's do that one more time.",
+      "body": "Repeating the last movement you completed helps your brain lock in the message: this is safe.",
+      "reps_remaining_indicator": true,
+      "reps": 3,
+      "cta": "I did it",
+      "completion_cta": "Finish session"
+    },
+    "session_complete": {
+      "screen_id": "session_complete",
+      "type": "completion",
+      "header": "Great work today.",
+      "body": "Every movement you completed sent your brain a signal: this is safe. That signal builds over time.",
+      "progress_visual": {
+        "type": "phase_tracker",
+        "state": "completed_phases_highlighted",
+        "note": "Shows which phases were completed this session"
+      },
+      "stats": [
+        { "label": "Phases completed", "value": "[X] of 5" },
+        { "label": "Average confidence", "value": "[X]/5" }
+      ],
+      "encouragement_states": {
+        "phases_1_to_2": "A solid start. You've already proven your spine can move safely. Next time, we'll build on that.",
+        "phases_1_to_3": "Halfway through. Your nervous system is collecting evidence that bending is okay. Keep going.",
+        "phases_1_to_4": "Four out of five. You're almost at the goal movement — and your brain knows it.",
+        "all_5": "You did it. You completed the full progression. That forward bend you just did? Your brain now has proof it's safe."
+      },
+      "cta": "Done for now"
+    },
+    "return_recap": {
+      "screen_id": "return_recap",
+      "type": "session_recap",
+      "header": "Welcome back.",
+      "body": "Last time, you completed [X] phases. Your brain has been processing that experience ever since.",
+      "last_session_summary": {
+        "phases_completed": "[X] of 5",
+        "average_confidence": "[X]/5",
+        "date": "[Last session date]"
+      },
+      "framing": "Today we'll start from the beginning to reinforce what your body already knows, then keep moving forward.",
+      "progress_visual": {
+        "type": "phase_tracker",
+        "state": "prior_completion_shown",
+        "note": "Phases completed last session shown in a distinct color; today starts from Phase 1"
+      },
+      "cta": "Let's go"
+    }
+  }
+}

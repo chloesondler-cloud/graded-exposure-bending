@@ -1,0 +1,72 @@
+{
+  "intake": {
+    "title": "Before We Get Moving",
+    "subtitle": "Help us understand your experience so we can personalize your program.",
+    "steps": [
+      {
+        "step": 1,
+        "question": "How long have you been dealing with back pain?",
+        "type": "single_select",
+        "options": [
+          "Less than 3 months",
+          "3 to 12 months",
+          "1 to 3 years",
+          "More than 3 years"
+        ]
+      },
+      {
+        "step": 2,
+        "question": "Which of these have you been avoiding or doing differently because of your back?",
+        "subtext": "Select all that apply.",
+        "type": "multi_select",
+        "options": [
+          "Picking things up off the floor",
+          "Putting on shoes or socks",
+          "Loading or unloading the dishwasher",
+          "Bending over a sink",
+          "Picking up a child or pet",
+          "Gardening or yard work",
+          "Getting in and out of a car",
+          "Something else"
+        ]
+      },
+      {
+        "step": 3,
+        "question": "When you do bend forward, how would you describe it?",
+        "type": "single_select",
+        "options": [
+          "I avoid it as much as possible",
+          "I do it, but very carefully",
+          "I've changed the way I do it",
+          "It doesn't bother me that much"
+        ]
+      },
+      {
+        "step": 4,
+        "question": "When bending causes pain or discomfort, what do you think is happening?",
+        "subtext": "Choose the one that feels most true.",
+        "type": "single_select",
+        "options": [
+          "My back is being damaged",
+          "My spine is fragile or unstable",
+          "My muscles are too weak to support it",
+          "I'm not sure, but it scares me",
+          "I know it's probably okay, but it still feels risky"
+        ]
+      },
+      {
+        "step": 5,
+        "question": "What would feel like a win for you?",
+        "subtext": "Select all that apply.",
+        "type": "multi_select",
+        "options": [
+          "Pick things up without hesitation",
+          "Move more freely in everyday life",
+          "Feel less nervous about certain movements",
+          "Understand why some movements feel threatening",
+          "Trust my back again"
+        ]
+      }
+    ]
+  }
+}

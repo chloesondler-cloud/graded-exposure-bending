@@ -1,0 +1,132 @@
+{
+  "program": {
+    "title": "Bending with Confidence",
+    "subtitle": "A step-by-step program to retrain your brain that bending is safe.",
+    "total_phases": 5
+  },
+  "phases": [
+    {
+      "phase": 1,
+      "name": "Seated Pelvic Tilts",
+      "hh_exercise_id": "seated_pelvic_tilts",
+      "label": "Seated Confidence",
+      "position": "always_shown",
+      "sets": 1,
+      "reps": "8–10",
+      "cue": "Sitting tall, gently rock your pelvis forward and back. Small, slow, controlled.",
+      "education": {
+        "headline": "Small movements are how we start.",
+        "body": "Your spine is already moving right now — safely. This is your starting point: proof that motion and safety can coexist."
+      },
+      "confidence_check": {
+        "prompt": "How did that feel?",
+        "scale": "1–5",
+        "anchors": {
+          "1": "Very threatening",
+          "3": "Neutral",
+          "5": "Completely safe"
+        }
+      }
+    },
+    {
+      "phase": 2,
+      "name": "Seated Child's Pose",
+      "hh_exercise_id": "seated_childs_pose",
+      "label": "Supported Flexion",
+      "position": "always_shown",
+      "sets": 1,
+      "reps": "3–5 holds",
+      "hold_seconds": 5,
+      "cue": "Sitting at the edge of your chair, slowly lean your chest toward your thighs. Rest your hands on your legs or a table.",
+      "education": {
+        "headline": "This is bending.",
+        "body": "Notice that you're doing it right now — and you're okay. Your body is handling this. That matters."
+      },
+      "confidence_check": {
+        "prompt": "How did that feel?",
+        "scale": "1–5",
+        "anchors": {
+          "1": "Very threatening",
+          "3": "Neutral",
+          "5": "Completely safe"
+        }
+      }
+    },
+    {
+      "phase": 3,
+      "name": "Seated Back Bend",
+      "hh_exercise_id": "seated_back_bend",
+      "label": "Independent Flexion",
+      "position": "progressive",
+      "sets": 1,
+      "reps": "6–8",
+      "cue": "From a seated position, slowly fold forward without resting on your thighs. Let your hands hang toward the floor. Move at your own pace.",
+      "education": {
+        "headline": "Your brain is updating its map.",
+        "body": "Every time you move and nothing goes wrong, your nervous system takes note. You're rewriting the signal that says 'bending = danger.'"
+      },
+      "confidence_check": {
+        "prompt": "How did that feel?",
+        "scale": "1–5",
+        "anchors": {
+          "1": "Very threatening",
+          "3": "Neutral",
+          "5": "Completely safe"
+        }
+      }
+    },
+    {
+      "phase": 4,
+      "name": "Standing Child's Pose",
+      "hh_exercise_id": "standing_childs_pose",
+      "label": "Standing with Support",
+      "position": "progressive",
+      "sets": 1,
+      "reps": "3–5 holds",
+      "hold_seconds": 5,
+      "cue": "Stand facing a wall or high surface. Place your hands on it and hinge your hips back, letting your spine lengthen. Your hands take some of the load.",
+      "education": {
+        "headline": "Gravity is involved now.",
+        "body": "Your spine is doing exactly what it was designed to do — bend, load, and return. This is not damage. This is function."
+      },
+      "confidence_check": {
+        "prompt": "How did that feel?",
+        "scale": "1–5",
+        "anchors": {
+          "1": "Very threatening",
+          "3": "Neutral",
+          "5": "Completely safe"
+        }
+      }
+    },
+    {
+      "phase": 5,
+      "name": "Forward Bend",
+      "hh_exercise_id": "forward_bend",
+      "label": "The Goal Movement",
+      "position": "progressive",
+      "sets": 1,
+      "reps": "5–8",
+      "cue": "Stand with feet hip-width apart. Slowly hinge forward from your hips, letting your arms hang toward the floor. Return slowly.",
+      "education": {
+        "headline": "Trust what you've built.",
+        "body": "You've navigated every step to get here. Your nervous system has been collecting evidence the whole time. This is that evidence paying off."
+      },
+      "confidence_check": {
+        "prompt": "How did that feel?",
+        "scale": "1–5",
+        "anchors": {
+          "1": "Very threatening",
+          "3": "Neutral",
+          "5": "Completely safe"
+        }
+      }
+    }
+  ],
+  "repetition_reinforcement": {
+    "trigger": "end_of_session",
+    "instruction": "Let's do that one more time.",
+    "body": "Repeating the last movement you completed helps your brain lock in the message: this is safe.",
+    "reps": 3
+  }
+}
